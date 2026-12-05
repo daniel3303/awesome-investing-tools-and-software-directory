@@ -1,1 +1,17 @@
-[]
+[
+	{
+		"name": "FrenzyCap",
+		"url": "https://www.frenzycap.com",
+		"categories": [
+			"Options",
+			"Institutional Ownership",
+			"Insider Data",
+			"ETF Analysis",
+			"Valuation Models",
+			"US Government Trades",
+			"Alerts",
+			"News"
+		],
+		"summary": "FrenzyCap is a market research site for self-directed investors covering options analytics and implied volatility, institutional 13F holdings, insider and government officials' trades, ETF holdings, earnings moves, and fair value estimates. It also provides price and chart alerts and news-based commentary on stock moves."
+	}
+]
