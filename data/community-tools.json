@@ -1,1 +1,13 @@
-[]
+[
+	{
+		"name": "Sidechair Trading Calculators",
+		"url": "https://sidechair.trading/tools",
+		"categories": [
+			"Position Sizing",
+			"Options P&L",
+			"Compounding Calculator",
+			"Risk Metrics"
+		],
+		"summary": "Sidechair Trading Calculators is a set of 13 free web calculators for position size, options profit at expiry, risk to reward, futures tick value, Kelly criterion and drawdown recovery. Each page includes a worked example, and no account is needed."
+	}
+]
